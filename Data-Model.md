@@ -61,15 +61,13 @@
 		ProductId
 		AuditInfo
 	
-	ProductPrice (product aggregate)
-		Id
+	ProductPrice (product aggregate)		
 		ProductId
 		Price
 		StartDate
 		EndDate
 	
-	ProductAsset (product aggregate)
-		Id
+	ProductAsset (product aggregate)		
 		Name
 		ProductId
 		Type (Thumbnail, Product Page, Zoom)
