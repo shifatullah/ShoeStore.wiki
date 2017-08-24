@@ -14,6 +14,17 @@
 		Suburb
 		State
 		PostCode
+**Admin Bounded Context (internal/private/very secured)**
+
+	User (aggregate root)
+		Id		
+		FirstName
+		LastName
+		EmailAddress
+                MobilePhone
+                LoginName
+                PasswordHash
+                Photo (byte[])
 
 **Products Bounded Context (internal/private)**
 
@@ -22,11 +33,11 @@
 		Name
 		AuditInfo
 	
-	ImageAsset (asset aggregate)
+	ImageAsset (asset entity)
 		AssetId
 		Size (Small 100 x 100, Medium 640 x 640, Large 800 x 800)
 		
-	VideoAsset (asset aggregate)
+	VideoAsset (asset entity)
 		AssetId
 	
 	Catalogue  (catalogue aggregate root)
@@ -56,18 +67,18 @@
 		CategoryId (hierarchicalid datatype)
 		AuditInfo
 	
-	CatalogueProduct (catalogue aggregate)
+	CatalogueProduct (catalogue entity)
 		CatalogueId
 		ProductId
 		AuditInfo
 	
-	ProductPrice (product aggregate)		
+	ProductPrice (product entity)		
 		ProductId
 		Price
 		StartDate
 		EndDate
 	
-	ProductAsset (product aggregate)		
+	ProductAsset (product entity)		
 		Name
 		ProductId
 		Type (Thumbnail, Product Page, Zoom)
@@ -112,7 +123,7 @@
 		Status (Created/ProductSelected/Booked/Shipped)
 		AuditInfo
 		
-	BasketItem (basket aggregate)
+	BasketItem (basket entity)
 		Id
 		BasketId
 		ProductCode
